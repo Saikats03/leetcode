@@ -11,6 +11,7 @@ Practicing leetcode problems
 | [0152-maximum-product-subarray](https://github.com/Saikats03/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/Saikats03/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Saikats03/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Saikats03/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -25,6 +26,7 @@ Practicing leetcode problems
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Saikats03/leetcode/tree/master/0217-contains-duplicate) |
+| [0560-subarray-sum-equals-k](https://github.com/Saikats03/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
 | ------- |
@@ -33,4 +35,5 @@ Practicing leetcode problems
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Saikats03/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Saikats03/leetcode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
