@@ -26,6 +26,7 @@ Practicing leetcode problems
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Saikats03/leetcode/tree/master/0217-contains-duplicate) |
+| [0424-longest-repeating-character-replacement](https://github.com/Saikats03/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/Saikats03/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
@@ -36,4 +37,12 @@ Practicing leetcode problems
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Saikats03/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Saikats03/leetcode/tree/master/0560-subarray-sum-equals-k) |
+## String
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/Saikats03/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/Saikats03/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
